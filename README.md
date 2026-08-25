@@ -10,6 +10,6 @@ I'm passionate about building amazing web applications.
 - Databases: PostgreSQL, MongoDB
 
 ### Connect with me
-- [Discord]([your-linkedin-url](https://discord.gg/2zjxybH4Ch))
+- [Discord]([https://discord.gg/2zjxybH4Ch])
 - [Twitter](your-twitter-url)
 - [Portfolio](your-portfolio-url)
