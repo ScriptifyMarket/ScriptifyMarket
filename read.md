@@ -21,9 +21,3 @@
 🎯 Owner <a href="">ScriptifyMarket</a><a href="https://discord.gg/2zjxybH4Ch">
 
 </p>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Switty6&label=Vizitatori&color=0E75B6&style=for-the-badge" />
-</div>
